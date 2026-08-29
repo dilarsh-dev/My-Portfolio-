@@ -1,0 +1,16 @@
+{
+  "name": "Muhammad Dil Arsh Portfolio",
+  "short_name": "M. Dil Arsh",
+  "description": "Official Portfolio of Muhammad Dil Arsh — Social Media Growth Specialist, Content Strategist, Graphic Designer & Front-End Developer",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0B0D19",
+  "theme_color": "#8B5CF6",
+  "icons": [
+    {
+      "src": "assets/images/muhammad_dil_arsh.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}
