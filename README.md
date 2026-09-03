@@ -9,7 +9,7 @@ This repository contains the complete, production-ready source code for **Muhamm
 
 ## 📌 Verified Profile Summary
 - **Full Name**: Muhammad Dil Arsh
-- **Location**: Rawalpindi, Pakistan
+- **Location**: Sargodha, Pakistan
 - **Education**: BS Computer Science Student
 - **Primary Positioning**: Social Media Growth Specialist
 - **Core Skills**: Graphic Designer (4+ Years), Social Media Growth (3+ Years), Front-End Developer (2+ Years), Content Strategist
